@@ -3,68 +3,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio - AmuPii</title>
-    <script src="script.js"></script>
+    <title>Portfólio - Herick (AmuPii)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=5">
+    <script src="script.js?v=5" defer></script>
 </head>
 
 <body>
     
     <div id="background-container">
-        <img id="gif-background" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeG0yNDZvdWJhbmlmM25wZGJxZDUzZHRhdW03cHdtZzExZGtmNmhwMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RHIKETUlUINYvV7CAO/giphy.gif" alt="Background GIF">
+        <canvas id="hybrid-bg-canvas"></canvas>
     </div>
     <div class="overlay"></div>
 
-    <nav>
-        <ul>
-            <li><a href="#home">Início</a></li>
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#carreira">Carreira</a></li>
-            <li><a href="#projetos">Projetos</a></li>
-            <li><a href="#contato">Contato</a></li>
-        </ul>
-        <div class="header-counter">
-            <button id="theme-toggle" aria-label="Alternar tema" title="Alternar tema">
-                <i class="fas fa-moon"></i>
-            </button>
-            <img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Famupii.github.io%2F&label=Visitantes&icon=people-fill&color=%23fff&message=&style=for-the-badge&tz=America%2FSao_Paulo" alt="Contador de Visitas">
-        </div>
-        
-    </nav>
+    <header class="site-header">
+        <nav aria-label="Navegação principal">
+            <a href="#home" class="brand-logo">
+                <span class="brand-dot"></span>
+                <span>AmuPii</span>
+            </a>
 
-    <div class="container">
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#carreira">Carreira</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#ferramentas">Stack</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <div class="header-actions">
+                <button id="theme-toggle" aria-label="Alternar tema" title="Alternar tema">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
         
         <section id="home" class="hero">
-            <h1>Olá, sou o Herick</h1>
-            <p>Também conhecido como AmuPii</p>
-            <p>DEV | Gamer | Tech Enthusiast</p>
-            <a href="https://github.com/AmuPii" class="hero-btn"><i class="fab fa-github"></i> Ver meu GitHub</a>
+            <div class="status-pill">
+                <span class="status-dot"></span>
+                <span>Desenvolvendo soluções com IA &amp; Python</span>
+            </div>
+
+            <h1>Olá, sou o <span class="gradient-text">Herick</span></h1>
+            <p class="hero-handle">@AmuPii &bull; DEV | Gamer | Tech Enthusiast</p>
+            <p class="hero-subtitle">
+                Técnico em Informática e graduando em Inteligência Artificial, criando automações, APIs e aplicações completas focadas em resolver problemas reais.
+            </p>
+
+            <div class="hero-actions">
+                <a href="https://github.com/AmuPii" target="_blank" rel="noopener" class="hero-btn primary">
+                    <i class="fab fa-github"></i> Ver meu GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/herickamupi/" target="_blank" rel="noopener" class="hero-btn secondary">
+                    <i class="fab fa-linkedin"></i> Conectar no LinkedIn
+                </a>
+            </div>
+
+            <div class="hero-metrics">
+                <div class="metric-item">
+                    <span class="metric-value">19+</span>
+                    <span class="metric-label">Repositórios Públicos</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item">
+                    <span class="metric-value">Python &amp; IA</span>
+                    <span class="metric-label">Foco Principal</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item">
+                    <span class="metric-value">Full Stack</span>
+                    <span class="metric-label">Backend, Desktop &amp; Web</span>
+                </div>
+            </div>
         </section>
 
-        <section id="sobre" style="text-align: center;">
-            <h2>Sobre Mim</h2>
+        <section id="sobre">
+            <div class="section-header">
+                <span class="section-kicker">Perfil</span>
+                <h2>Sobre Mim</h2>
+            </div>
             
             <div class="about-container">
                 <div class="about-image">
-                    <img src="https://avatars.githubusercontent.com/u/69117123?v=4" alt="Foto de AmuPii">
+                    <div class="avatar-ring">
+                        <img src="https://avatars.githubusercontent.com/u/69117123?v=4" alt="Foto de AmuPii">
+                    </div>
                 </div>
 
                 <div class="about-text">
+                    <div class="education-badges">
+                        <span class="edu-pill"><i class="fas fa-graduation-cap"></i> Técnico em Informática</span>
+                        <span class="edu-pill accent"><i class="fas fa-brain"></i> Cursando Inteligência Artificial</span>
+                    </div>
+
                     <p>
-                        Sou apaixonado por tecnologia e desenvolvimento. Formado como Técnico em Informática e Cursando Inteligencia Artificial. Atualmente estou focando meus estudos em Python e Dados.
-                        Estou em constante evolução, buscando aprimoramento técnico por meio do estudo contínuo de novas tecnologias, ferramentas e padrões de arquitetura.
+                        Sou apaixonado por tecnologia e desenvolvimento. Atualmente concentro meus estudos e projetos em Python, Dados e Engenharia de IA, sempre em evolução por meio do estudo contínuo de novas ferramentas e padrões de arquitetura.
                     </p>
-                    <p>Aprender faz parte do processo — evoluir é parte do trabalho.</p>
+                    <blockquote class="about-quote">
+                        “Aprender faz parte do processo — evoluir é parte do trabalho.”
+                    </blockquote>
                     
-                    <h3 style="margin-top: 20px;">Habilidades</h3>
+                    <h3 class="subsection-title">Habilidades Principais</h3>
                     <div class="skills-list">
                         <span class="skill-tag">Python</span>
+                        <span class="skill-tag">IA Engineering</span>
+                        <span class="skill-tag">FastAPI</span>
                         <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">React</span>
                         <span class="skill-tag">HTML/CSS</span>
                         <span class="skill-tag">Git/GitHub</span>
-                        <span class="skill-tag">IA Engineering</span>
                         <span class="skill-tag">Frontend</span>
                         <span class="skill-tag">Backend</span>
                     </div>
@@ -72,20 +126,33 @@
             </div>
         </section>
 
-<section id="carreira" style="text-align: center;">
-            <h2>Minha Trajetória</h2>
-            <p style="margin-bottom: 40px;">
-                Aqui está um resumo da minha evolução profissional e acadêmica. 
-                Sempre buscando novos desafios e aprendendo tecnologias que resolvem problemas reais.
-            </p>
+        <section id="carreira">
+            <div class="section-header">
+                <span class="section-kicker">Evolução</span>
+                <h2>Minha Trajetória</h2>
+                <p class="section-desc">
+                    Resumo da minha evolução profissional e acadêmica, sempre buscando novos desafios e tecnologias que resolvem problemas reais.
+                </p>
+            </div>
 
             <div class="timeline">
                 
                 <div class="timeline-item">
-                    <span class="timeline-date"> 2025 -> Atualmente</span>
+                    <span class="timeline-date">2026 -> Atualmente</span>
+                    <div class="timeline-content">
+                        <div class="timeline-top">
+                            <h3>Aplicativos com IA &amp; Soluções Empresariais</h3>
+                            <span class="timeline-tag">Atual</span>
+                        </div>
+                        <p>Ao longo do ano, desenvolvi aplicativos integrados com Inteligência Artificial e soluções práticas voltadas para empresas.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">2025 -> 2026</span>
                     <div class="timeline-content">
                         <h3>Desenvolvedor</h3>
-                        <p>Foco total em projetos de automação com Python, Web Scraping e criação aplicativos, Atualmente Aprofundando estudos em Dados e API's.</p>
+                        <p>Foco total em projetos de automação com Python, Web Scraping e criação de aplicativos, aprofundando estudos em Dados e APIs.</p>
                     </div>
                 </div>
 
@@ -93,209 +160,354 @@
                     <span class="timeline-date">2020 -> 2023</span>
                     <div class="timeline-content">
                         <h3>Início na Programação</h3>
-                        <p>Comecei meus estudos sérios em lógica de Programação e Python. Desenvolvi meus primeiros scripts para automatizar tarefas repetitivas porém não dei continuidade até 2023. onde estava no fim da escola e decidi focar e decidir como prosseguir na carreira .</p>
+                        <p>Iniciei meus estudos em lógica de programação e Python, criando os primeiros scripts para automatizar tarefas repetitivas e consolidando a decisão de seguir carreira na tecnologia ao fim do ensino médio.</p>
                     </div>
                 </div>
 
                 <div class="timeline-item">
                     <span class="timeline-date">2017 -> 2020</span>
                     <div class="timeline-content">
-                        <h3>Buscando encontrar meu sonho.</h3>
-                        <p>Foi nesse período que comecei a explorar diferentes áreas e descobrir o que realmente me motiva. python estava sendo uma das linguagens que mais me interessava. porém não inciava por medo.</p>
+                        <h3>Buscando Encontrar Meu Caminho</h3>
+                        <p>Período de exploração tecnológica e descoberta do que realmente me motiva, despertando o interesse inicial pela linguagem Python e pelo ecossistema de desenvolvimento.</p>
                     </div>
                 </div>
 
             </div>
         </section>
 
-        <section id="projetos" style="text-align: center;">
-            <h2>Meus Projetos <small style="font-size: 0.5em; font-weight: normal;">(Arraste para o lado)</small></h2>
+        <section id="projetos">
+            <div class="section-header">
+                <span class="section-kicker">Portfólio</span>
+                <h2>Meus Projetos</h2>
+            </div>
+
+            <div class="controls-bar">
+                <div class="filter-pills" id="project-filters" role="tablist" aria-label="Filtrar projetos">
+                    <button class="filter-pill active" data-filter="all" role="tab" aria-selected="true">Todos <span class="pill-count">9</span></button>
+                    <button class="filter-pill" data-filter="destaque" role="tab" aria-selected="false">Destaques</button>
+                    <button class="filter-pill" data-filter="python" role="tab" aria-selected="false">Python &amp; Automação</button>
+                    <button class="filter-pill" data-filter="web" role="tab" aria-selected="false">Web &amp; Dados</button>
+                </div>
+
+                <div class="slider-controls">
+                    <span class="drag-hint">Arraste ou navegue</span>
+                    <button type="button" class="slider-nav-btn" id="slider-prev" aria-label="Projeto anterior">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button type="button" class="slider-nav-btn" id="slider-next" aria-label="Próximo projeto">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
             
             <div class="slider-container">
-                <div class="slider">
+                <div class="slider" id="projects-slider">
                     
-                    <div class="project-card">
-                        <h3>Experimentando DB</h3>
-                        <p>Um projeto focado em testes e aprendizado sobre manipulação de Banco de Dados. Testes de queries e estrutura.</p>
-                        <a href="https://github.com/AmuPii/ExperimentandoDB" class="repo-btn">
-                            <i class="fas fa-code"></i> Ver Github
-                        </a>
-                    </div>
-
-                    <div class="project-card">
+                    <article class="project-card" data-category="destaque python">
+                        <div class="card-top">
+                            <span class="card-badge featured">Destaque</span>
+                            <span class="card-date">Dez 2026</span>
+                        </div>
                         <h3>YouTube Downloader</h3>
-                        <p>Script de API e Automação. para realizar downloads de vídeos do YouTube e Outras plataformas de forma prática e rápida.</p>
-                        <a href="https://github.com/AmuPii/ytbdownloadscript" class="repo-btn">
-                            <i class="fas fa-code"></i> Ver Github
+                        <p>Script de API e automação para realizar downloads de vídeos do YouTube e outras plataformas de forma prática e rápida.</p>
+                        <div class="card-tags">
+                            <span>Python</span>
+                            <span>Automação</span>
+                            <span>CLI / API</span>
+                        </div>
+                        <a href="https://github.com/AmuPii/ytbdownloadscript" target="_blank" rel="noopener" class="repo-btn">
+                            <i class="fas fa-code"></i> Ver Github <i class="fas fa-arrow-up-right-from-square btn-ext"></i>
                         </a>
-                    </div>
+                    </article>
 
-                    <div class="project-card">
-                        <h3>Meu Portfólio</h3>
-                        <p>Este site que você está vendo! Feito com HTML, CSS, JS e hospedado no GitHub Pages.</p>
-                        <a href="https://github.com/AmuPii/AmuPii.github.io" class="repo-btn">
-                            <i class="fas fa-code"></i> Ver Github
+                    <article class="project-card" data-category="destaque python web">
+                        <div class="card-top">
+                            <span class="card-badge featured">Destaque</span>
+                            <span class="card-date">Dez 2026</span>
+                        </div>
+                        <h3>ToComFome Totem</h3>
+                        <p>Sistema completo de autoatendimento e painel administrativo desktop feito com Python (FastAPI, Flet, SQLite) e interface touch em React.</p>
+                        <div class="card-tags">
+                            <span>FastAPI</span>
+                            <span>Flet</span>
+                            <span>React</span>
+                            <span>SQLite</span>
+                        </div>
+                        <a href="https://github.com/AmuPii/ToComFome-Totem" target="_blank" rel="noopener" class="repo-btn">
+                            <i class="fas fa-code"></i> Ver Github <i class="fas fa-arrow-up-right-from-square btn-ext"></i>
                         </a>
-                    </div>
+                    </article>
 
-                    <div class="project-card">
-                        <h3>App de WebScraping</h3>
-                        <p>WebAPP de Scraping Feito com HTML, CSS e Python Web. Utilizando bibliotecas como "requests" e "beautifulsoup".</p>
-                        <a href="https://github.com/AmuPii/WEB-APP-Scraping-python" class="repo-btn">
-                            <i class="fas fa-code"></i> Ver Github
-                        </a>
-                    </div>
-
-                    <div class="project-card">
+                    <article class="project-card" data-category="python">
+                        <div class="card-top">
+                            <span class="card-badge">Estudos</span>
+                            <span class="card-date">Set 2026</span>
+                        </div>
                         <h3>Curso de Aprendizado Python</h3>
-                        <p>Material de estudo e exercícios realizados Aprendendo A Programar e Automatizar do Zero com Python.</p>
-                        <a href="https://github.com/AmuPii/Aprendizado-Python-automatico" class="repo-btn">
-                            <i class="fas fa-code"></i> Ver Github
+                        <p>Material prático e exercícios desenvolvidos aprendendo programação e automação do zero com Python.</p>
+                        <div class="card-tags">
+                            <span>Python</span>
+                            <span>Scripts</span>
+                        </div>
+                        <a href="https://github.com/AmuPii/Aprendizado-Python-automatico" target="_blank" rel="noopener" class="repo-btn">
+                            <i class="fas fa-code"></i> Ver Github <i class="fas fa-arrow-up-right-from-square btn-ext"></i>
                         </a>
-                    </div>
+                    </article>
 
-                    <div class="project-card">
-                        <h3>FreeCodeCamp Aprendizado</h3>
-                        <p>Bootcamp Aprendendo à Programar em Python com FreeCodeCamp.</p>
-                        <a href="https://github.com/AmuPii/FreeCodeCamp-Aprendizado" class="repo-btn">
-                            <i class="fas fa-code"></i> Ver Github
+                    <article class="project-card" data-category="web">
+                        <div class="card-top">
+                            <span class="card-badge">Web</span>
+                            <span class="card-date">Mai 2026</span>
+                        </div>
+                        <h3>Meu Portfólio</h3>
+                        <p>Este site interativo que você está navegando, construído com HTML5, CSS3, Canvas 2D e JavaScript no GitHub Pages.</p>
+                        <div class="card-tags">
+                            <span>HTML/CSS</span>
+                            <span>JavaScript</span>
+                            <span>Canvas</span>
+                        </div>
+                        <a href="https://github.com/AmuPii/AmuPii.github.io" target="_blank" rel="noopener" class="repo-btn">
+                            <i class="fas fa-code"></i> Ver Github <i class="fas fa-arrow-up-right-from-square btn-ext"></i>
                         </a>
-                    </div>
+                    </article>
 
-                    <div class="project-card">
-                        <h3>Gerador de Qrcode Simples</h3>
-                        <p>Material de Aprendizado Experiemntando um Gerador de QRCODE .</p>
-                        <a href="https://github.com/AmuPii/Gerador-de-QRcode-Simples" class="repo-btn">
-                            <i class="fas fa-code"></i> Ver Github
-                        </a>
-                    </div>
-
-                    <div class="project-card">
+                    <article class="project-card" data-category="destaque web">
+                        <div class="card-top">
+                            <span class="card-badge featured">Destaque</span>
+                            <span class="card-date">Mai 2026</span>
+                        </div>
                         <h3>MedFlow - Controle de Medicamento</h3>
-                        <p>App Simples desenvolvido para Controle de uso de medicamento. .</p>
-                        <a href="https://github.com/AmuPii/MedFlow" class="repo-btn">
-                            <i class="fas fa-code"></i> Ver Github
+                        <p>Aplicação prática desenvolvida para organização de horários e controle de uso de medicamentos.</p>
+                        <div class="card-tags">
+                            <span>JavaScript</span>
+                            <span>Web App</span>
+                        </div>
+                        <a href="https://github.com/AmuPii/MedFlow" target="_blank" rel="noopener" class="repo-btn">
+                            <i class="fas fa-code"></i> Ver Github <i class="fas fa-arrow-up-right-from-square btn-ext"></i>
                         </a>
-                    </div>
+                    </article>
+
+                    <article class="project-card" data-category="python">
+                        <div class="card-top">
+                            <span class="card-badge">Bootcamp</span>
+                            <span class="card-date">Abr 2026</span>
+                        </div>
+                        <h3>FreeCodeCamp Aprendizado</h3>
+                        <p>Projetos e desafios práticos concluídos durante a formação de programação em Python pelo FreeCodeCamp.</p>
+                        <div class="card-tags">
+                            <span>Python</span>
+                            <span>Algoritmos</span>
+                        </div>
+                        <a href="https://github.com/AmuPii/FreeCodeCamp-Aprendizado" target="_blank" rel="noopener" class="repo-btn">
+                            <i class="fas fa-code"></i> Ver Github <i class="fas fa-arrow-up-right-from-square btn-ext"></i>
+                        </a>
+                    </article>
+
+                    <article class="project-card" data-category="python web">
+                        <div class="card-top">
+                            <span class="card-badge">Automação</span>
+                            <span class="card-date">Jan 2026</span>
+                        </div>
+                        <h3>App de WebScraping</h3>
+                        <p>Aplicação web de coleta de dados feita com HTML, CSS e Python utilizando Requests e BeautifulSoup.</p>
+                        <div class="card-tags">
+                            <span>Python</span>
+                            <span>BeautifulSoup</span>
+                            <span>Web</span>
+                        </div>
+                        <a href="https://github.com/AmuPii/WEB-APP-Scraping-python" target="_blank" rel="noopener" class="repo-btn">
+                            <i class="fas fa-code"></i> Ver Github <i class="fas fa-arrow-up-right-from-square btn-ext"></i>
+                        </a>
+                    </article>
+
+                    <article class="project-card" data-category="web">
+                        <div class="card-top">
+                            <span class="card-badge">Dados</span>
+                            <span class="card-date">Dez 2025</span>
+                        </div>
+                        <h3>Experimentando DB</h3>
+                        <p>Laboratório focado em modelagem, queries SQL e manipulação prática de bancos de dados relacionais.</p>
+                        <div class="card-tags">
+                            <span>PostgreSQL</span>
+                            <span>SQL</span>
+                        </div>
+                        <a href="https://github.com/AmuPii/ExperimentandoDB" target="_blank" rel="noopener" class="repo-btn">
+                            <i class="fas fa-code"></i> Ver Github <i class="fas fa-arrow-up-right-from-square btn-ext"></i>
+                        </a>
+                    </article>
+
+                    <article class="project-card" data-category="python">
+                        <div class="card-top">
+                            <span class="card-badge">Utilitário</span>
+                            <span class="card-date">Dez 2025</span>
+                        </div>
+                        <h3>Gerador de QR Code Simples</h3>
+                        <p>Ferramenta enxuta em Python desenvolvida para geração rápida e personalizada de códigos QR.</p>
+                        <div class="card-tags">
+                            <span>Python</span>
+                            <span>Automação</span>
+                        </div>
+                        <a href="https://github.com/AmuPii/Gerador-de-QRcode-Simples" target="_blank" rel="noopener" class="repo-btn">
+                            <i class="fas fa-code"></i> Ver Github <i class="fas fa-arrow-up-right-from-square btn-ext"></i>
+                        </a>
+                    </article>
 
                 </div>
             </div>
         </section>
-        <section id="ferramentas" style="text-align: center;">
-            <h2>Ferramentas que Utilizo</h2>
-            <p>Minha stack tecnológica e softwares do dia a dia.</p>
+
+        <section id="ferramentas">
+            <div class="section-header">
+                <span class="section-kicker">Ecossistema</span>
+                <h2>Ferramentas que Utilizo</h2>
+                <p class="section-desc">Minha stack tecnológica e softwares do dia a dia.</p>
+            </div>
+
+            <div class="controls-bar compact">
+                <div class="filter-pills" id="tool-filters" role="tablist" aria-label="Filtrar ferramentas">
+                    <button class="filter-pill active" data-tool-filter="all" role="tab" aria-selected="true">Todas</button>
+                    <button class="filter-pill" data-tool-filter="backend" role="tab" aria-selected="false">Backend &amp; Dados</button>
+                    <button class="filter-pill" data-tool-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+                    <button class="filter-pill" data-tool-filter="devtools" role="tab" aria-selected="false">IA &amp; DevTools</button>
+                </div>
+            </div>
             
-            <div class="tools-grid">
+            <div class="tools-grid" id="tools-grid">
                 
-                <div class="tool-card">
-                    <i class="fas fa-robot tool-icon"></i>
-                    <h3>Gemini Pro</h3>
-                    <p>IA avançada do Google que utilizo para auxílio lógico, refatoração e brainstorming.</p>
-                </div>
-
-                <div class="tool-card">
-                    <i class="fas fa-wind tool-icon"></i>
-                    <h3>Windsurf</h3>
-                    <p>IDE moderna focada em fluxo (flow), integrando IA para agilizar o desenvolvimento.</p>
-                </div>
-
-                <div class="tool-card">
-                    <i class="fas fa-code tool-icon"></i>
-                    <h3>VS Code</h3>
-                    <p>Editor de código leve e extensível, minha base principal.</p>
-                </div>
-
-                <div class="tool-card">
-                    <i class="fab fa-git-alt tool-icon"></i>
-                    <h3>Git</h3>
-                    <p>Sistema de controle de versão essencial para gerenciar o histórico dos meus projetos.</p>
-                </div>
-
-                <div class="tool-card">
+                <div class="tool-card" data-tool-cat="backend">
                     <i class="fab fa-python tool-icon"></i>
                     <h3>Python</h3>
-                    <p>Minha linguagem principal para Automação, Scripts, Backend e Dados.</p>
+                    <p>Linguagem principal para Automação, APIs, Backend, IA e Dados.</p>
                 </div>
 
-                <div class="tool-card">
-                    <i class="fas fa-database tool-icon"></i>
-                    <h3>PostgreSQL</h3>
-                    <p>Sistema de banco de dados relacional robusto que aprendi a utilizar para persistência de dados.</p>
+                <div class="tool-card" data-tool-cat="backend">
+                    <i class="fas fa-bolt tool-icon"></i>
+                    <h3>FastAPI</h3>
+                    <p>Framework moderno de alta performance para APIs REST e sistemas em Python.</p>
                 </div>
 
-                <div class="tool-card">
-                    <i class="fab fa-html5 tool-icon"></i>
-                    <h3>HTML 5</h3>
-                    <p>Linguagem de marcação utilizada para estruturar todo o conteúdo das minhas páginas web.</p>
-                </div>
-
-                <div class="tool-card">
-                    <i class="fab fa-css3-alt tool-icon"></i>
-                    <h3>CSS 3</h3>
-                    <p>Linguagem de estilo usada para dar vida, cores e layout responsivo aos meus projetos.</p>
-                </div>
-
-                <div class="tool-card">
-                    <i class="fab fa-js tool-icon"></i>
-                    <h3>JavaScript</h3>
-                    <p>Linguagem que adiciona interatividade, lógica e dinamismo aos elementos da web.</p>
-                </div>
-
-                <div class="tool-card">
-                    <i class="fas fa-laptop-code tool-icon"></i>
-                    <h3>PyCharm</h3>
-                    <p>IDE robusta específica para Python, ideal para grandes projetos e debugging complexo.</p>
-                </div>
-
-                <div class="tool-card">
+                <div class="tool-card" data-tool-cat="backend">
                     <i class="fas fa-book-open tool-icon"></i>
                     <h3>Django</h3>
-                    <p>Framework web Python que utilizo para desenvolvimento rápido e eficiente de aplicações web.</p>
+                    <p>Framework web Python robusto para desenvolvimento rápido de aplicações completas.</p>
                 </div>
 
-                <div class="tool-card">
+                <div class="tool-card" data-tool-cat="backend">
+                    <i class="fas fa-database tool-icon"></i>
+                    <h3>PostgreSQL</h3>
+                    <p>Banco de dados relacional que utilizo para modelagem e persistência segura.</p>
+                </div>
+
+                <div class="tool-card" data-tool-cat="frontend">
+                    <i class="fab fa-react tool-icon"></i>
+                    <h3>React</h3>
+                    <p>Biblioteca moderna para interfaces reativas, fluidas e componentizadas.</p>
+                </div>
+
+                <div class="tool-card" data-tool-cat="frontend">
+                    <i class="fab fa-js tool-icon"></i>
+                    <h3>JavaScript</h3>
+                    <p>Linguagem que adiciona interatividade, animações e dinamismo na web.</p>
+                </div>
+
+                <div class="tool-card" data-tool-cat="frontend">
+                    <i class="fab fa-html5 tool-icon"></i>
+                    <h3>HTML 5</h3>
+                    <p>Estruturação semântica e acessível para aplicações e páginas web.</p>
+                </div>
+
+                <div class="tool-card" data-tool-cat="frontend">
+                    <i class="fab fa-css3-alt tool-icon"></i>
+                    <h3>CSS 3</h3>
+                    <p>Estilização responsiva, temas dinâmicos e interfaces modernas.</p>
+                </div>
+
+                <div class="tool-card" data-tool-cat="devtools">
+                    <i class="fas fa-robot tool-icon"></i>
+                    <h3>Gemini Pro</h3>
+                    <p>IA avançada do Google utilizada para arquitetura, refatoração e agentes.</p>
+                </div>
+
+                <div class="tool-card" data-tool-cat="devtools">
+                    <i class="fas fa-wind tool-icon"></i>
+                    <h3>Windsurf</h3>
+                    <p>IDE moderna focada em fluxo contínuo integrando IA ao desenvolvimento.</p>
+                </div>
+
+                <div class="tool-card" data-tool-cat="devtools">
+                    <i class="fas fa-code tool-icon"></i>
+                    <h3>VS Code</h3>
+                    <p>Editor de código leve, versátil e extensível no dia a dia.</p>
+                </div>
+
+                <div class="tool-card" data-tool-cat="devtools">
+                    <i class="fas fa-laptop-code tool-icon"></i>
+                    <h3>PyCharm</h3>
+                    <p>IDE dedicada para projetos Python de maior porte e debugging avançado.</p>
+                </div>
+
+                <div class="tool-card" data-tool-cat="devtools">
+                    <i class="fab fa-git-alt tool-icon"></i>
+                    <h3>Git</h3>
+                    <p>Controle de versão essencial para histórico limpo e colaboração.</p>
+                </div>
+
+                <div class="tool-card" data-tool-cat="devtools">
                     <i class="fab fa-microsoft tool-icon"></i>
                     <h3>Office</h3>
-                    <p>Conjunto de ferramentas (Excel, Word) para documentação, planilhas e organização geral.</p>
+                    <p>Documentação técnica, planilhas analíticas e organização operacional.</p>
                 </div>
 
             </div>
         </section>
 
-        <section id="Contato" class="contato-section" >
-    <div class="contato-header">
-        <h2>Contato</h2>
-        <p>Vamos conversar sobre seu próximo projeto</p>
-    </div>
+        <section id="contato" class="contato-section">
+            <div class="section-header centered">
+                <span class="section-kicker">Conexão</span>
+                <h2>Contato</h2>
+                <p class="section-desc">Vamos conversar sobre seu próximo projeto ou oportunidade.</p>
+            </div>
 
-    <div class="contato-links">
-        <a href="https://www.google.com/maps/place/Belo+Horizonte+-+MG" target="_blank" class="contato-btn">
-            📍 Localização - Belo Horizonte
-        </a>
-        
-        <a href="mailto:herickao.luis@gmail.com" class="contato-btn">
-            ✉️ Enviar Email
-        </a>
-        
-        <a href="https://www.linkedin.com/in/herickamupi/" title="LinkedIn" target="_blank" class="contato-btn">
-            💼 Meu LinkedIn
-        </a>
-    </div>
-</section>
-
-        <section id="contato" style="text-align: center;">
-            <h2>Redes Sociais</h2>
-            <p>Me encontre nas redes sociais abaixo:</p>
-            <div class="social-links">
-                <a href="https://github.com/AmuPii" title="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://x.com/zNarutoPvP" title="X / Twitter"><i class="fab fa-twitter"></i></a>
-                <a href="https://www.instagram.com/" title="Instagram"><i class="fab fa-instagram"></i></a>
-                <a href="https://www.linkedin.com/in/herickamupi/" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://youtube.com/@znarutopvp9735?si=Uz67-RLw2Sn8B6S-" title="YouTube"><i class="fab fa-youtube"></i></a>
+            <div class="contato-grid">
+                <a href="https://www.google.com/maps/place/Belo+Horizonte+-+MG" target="_blank" rel="noopener" class="contato-card">
+                    <span class="contato-icon"><i class="fas fa-location-dot"></i></span>
+                    <div>
+                        <span class="contato-label">Localização</span>
+                        <strong>Belo Horizonte - MG</strong>
+                    </div>
+                </a>
+                
+                <a href="mailto:herickao.luis@gmail.com" class="contato-card">
+                    <span class="contato-icon"><i class="fas fa-envelope"></i></span>
+                    <div>
+                        <span class="contato-label">E-mail Direto</span>
+                        <strong>herickao.luis@gmail.com</strong>
+                    </div>
+                </a>
+                
+                <a href="https://www.linkedin.com/in/herickamupi/" title="LinkedIn" target="_blank" rel="noopener" class="contato-card">
+                    <span class="contato-icon"><i class="fab fa-linkedin-in"></i></span>
+                    <div>
+                        <span class="contato-label">Rede Profissional</span>
+                        <strong>/in/herickamupi</strong>
+                    </div>
+                </a>
             </div>
         </section>
 
-    </div>
+        <section id="redes-sociais" class="social-section">
+            <h2>Redes Sociais</h2>
+            <p class="section-desc">Acompanhe meus conteúdos e códigos nas plataformas abaixo:</p>
+            <div class="social-links">
+                <a href="https://github.com/AmuPii" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/herickamupi/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://x.com/zNarutoPvP" target="_blank" rel="noopener" title="X / Twitter" aria-label="X / Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://youtube.com/@znarutopvp9735?si=Uz67-RLw2Sn8B6S-" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </section>
+
+    </main>
 
     <footer>
         <p>&copy; 2024 AmuPii - Desenvolvido com GitHub Pages</p>
